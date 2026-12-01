@@ -7,7 +7,10 @@
     "noEmit": true,
     "skipLibCheck": true,
     "noUnusedLocals": false,
-    "noUnusedParameters": false
+    "noUnusedParameters": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "rootDir": "./src"
   },
   "include": [
     "*.ts",
@@ -16,6 +19,7 @@
     "src/inference-challenges/part-c-inference-candidates.ts",
     "src/inference-challenges/part-d-variance.ts",
     "src/inference-challenges/part-e-controlling-inference.ts",
-    "src/inference-challenges/part-f-boss-level.ts"
+    "src/inference-challenges/part-f-boss-level.ts",
+    "src/**/*"
   ]
 }
